@@ -29,7 +29,5 @@ The program uses web scraping to verify student credentials and scrape attendanc
 This project requires Python 2.x and the following libraries:
 - `requests`
 - `beautifulsoup4`
-- `lxml`
-- `tabulate`
 
 Install dependencies with pip:
